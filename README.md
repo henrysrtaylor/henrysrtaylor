@@ -5,6 +5,7 @@ Data Scientist & ML Engineer at Microsoft. Using this space to capture and docum
 ### Some Previous Work 
 
 - [DeepNum](https://github.com/henrysrtaylor/DeepNum) - A modular Deep Learning framework built from scratch using NumPy.
+- [Economic Multi Agent Research System](https://github.com/henrysrtaylor/economic-multi-agent-research-system) - Targeting online disinformation, EMARS uses a multi-agent ReAct framework and MCP server.
 - [Azure RAG Accelerator](https://github.com/henrysrtaylor/azure-rag-accelerator) - Azure-based Retrieval-Augmented Generation (RAG) solution/ accelerator.
 - [Azure Secure ML Environment](https://github.com/henrysrtaylor/azure-secure-ml-env) - Full Azure ML env creation to support a secure sandbox for ML or AI development.
 - [Eigenface Face Recognition](https://github.com/henrysrtaylor/face-recognition-eigenface) - Tutorial for face recognition using Eigenfaces (PCA) approach.
@@ -16,8 +17,6 @@ Data Scientist & ML Engineer at Microsoft. Using this space to capture and docum
 
 - **MicroLM** - 20M parameter transformer (decoder) based SLM trained from scratch through pre-training, post-training and alignment 
 - **Algorithmic Chess Lab** - A Python chess environment for building and challenging custom chess AI agents/algorithms
-- **Agentic Fact Checker** - Multi-agent fact-verification engine to combat disinformation with ReAct reasoning loops, and dynamic MCP tools.
-
 
 <!--
 **henrysrtaylor/henrysrtaylor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
