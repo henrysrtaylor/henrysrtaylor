@@ -1,6 +1,6 @@
 ## Hello there 👋
 
-Data Scientist & ML Engineer at Microsoft. Using this space to capture and document some of my open-source work and personal projects as I go.
+Data Scientist & ML Engineer at Microsoft. Using this space to capture and document some of my side quests, personal projects and open-source work as I go.
 
 ### Some Previous Work 
 
@@ -17,18 +17,3 @@ Data Scientist & ML Engineer at Microsoft. Using this space to capture and docum
 
 - **MicroLM** - 20M parameter transformer (decoder) based SLM trained from scratch through pre-training, post-training and alignment 
 - **Algorithmic Chess Lab** - A Python chess environment for building and challenging custom chess AI agents/algorithms
-
-<!--
-**henrysrtaylor/henrysrtaylor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
